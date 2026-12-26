@@ -1,0 +1,63 @@
+Mean Loss: 2.78
+95th Percentile Loss: 11.50
+Tail 95th Percentile Loss: 15.64
+Max Loss: 47.60
+lookup_old_both 2.781829 4.197888173207929 11.500000000000002 15.58914
+Mean Loss: 5.13
+95th Percentile Loss: 13.90
+Tail 95th Percentile Loss: 17.98
+Max Loss: 47.60
+lookup_old_float 5.129784 4.470157795128042 13.900000000000002 17.96078
+Mean Loss: 0.10
+Std: 0.35
+95th Percentile Loss: 0.80
+Tail 95th Percentile Loss: 1.43
+Max Loss: 6.30
+lookup_sorted_dtype_bug 0.09811 0.354273097906121 0.7999999999999999 1.42174
+Mean Loss: 0.62
+Std: 0.67
+95th Percentile Loss: 1.90
+Tail 95th Percentile Loss: 2.58
+Max Loss: 6.70
+lookup_sorted_float 0.621392 0.6685274731347994 1.9000000000000004 2.57648
+Mean Loss: 81010.41
+95th Percentile Loss: 222805.78
+Tail 95th Percentile Loss: 289050.80
+Max Loss: 770428.25
+unscaled_old_pmf 81010.4063571 72245.38660745334 222805.17 289050.795246
+Mean Loss: 25030.64
+Std: 22782.14
+95th Percentile Loss: 70312.24
+Tail 95th Percentile Loss: 91031.88
+Max Loss: 263025.11
+unscaled_sorted 25030.6384597 22782.14403958787 70312.23000000003 91031.884426
+[Gamma calibration] EN=27.8444, VarN=557.407
+[Gamma calibration] mu_bar (per-event mean from lookup) = 0.0991221
+[Gamma calibration] Var(mu(S)) = -0.00338465
+[Gamma calibration] Var(L)_target = 17.29  ->  Var(X)_target = 0.424263
+[Gamma calibration] Solved constant shape k = 0.0153963
+Mean Loss: 0.62
+Std: 3.41
+95th Percentile Loss: 2.81
+Tail 95th Percentile Loss: 10.31
+Max Loss: 154.79
+scaled_committed 0.62133530094849 3.4111088552399913 2.8144142268289176 10.308473293241367
+[Gamma calibration] EN=27.8444, VarN=557.407
+[Gamma calibration] mu_bar (per-event mean from lookup) = 0.0991221
+[Gamma calibration] Var(mu(S)) = -0.00338465
+[Gamma calibration] Var(L)_target = 17.29  ->  Var(X)_target = 0.424263
+[Gamma calibration] Solved constant shape k = 0.0691
+Mean Loss: 2.80
+Std: 7.94
+95th Percentile Loss: 14.42
+Tail 95th Percentile Loss: 29.46
+Max Loss: 308.44
+scaled_dirty_override 2.8025548371041946 7.935579498145469 14.416898321880229 29.456165001904537
+lookup_correct_1m 0.6189077999999999 0.6635553594834119 1.9 2.5519380000000003
+lookup_correct_100k 0.617023 0.6613859066165532 1.9 2.54354
+unscaled_correct_1m 25000.107979520002 22737.415854006947 69989.15999999997 90917.0504614
+unscaled_correct_100k 25001.0003551 22701.771492884756 69941.02999999998 90711.367696
+scaled_explicit_shape_1m 0.6181637298056853 1.739546021931548 3.1661610610533164 6.473222554672669
+scaled_explicit_shape_100k 0.6208151675226145 1.7439433255306416 3.1745835906554474 6.4911555857410725
+scaled_fixed_annual_variance_1m 0.6175464152624974 4.154609451030766 2.262393492072211 11.049661599715773
+scaled_fixed_annual_variance_100k 0.6036771069908783 3.850592816399424 2.285429699975292 10.733407497358918

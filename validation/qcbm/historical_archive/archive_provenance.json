@@ -1,0 +1,26 @@
+{
+  "source_folder": "Original local q-hail checkout",
+  "source_files": {
+    "qcbm_summary_kl.csv": {
+      "sha256": "a302737900ee2741eca879ba170823a8992e7415d57ecc2ce4ef4c8fe6e326e0",
+      "mtime_local": "2025-07-31T17:35:44-07:00"
+    },
+    "qcbm_summary_js.csv": {
+      "sha256": "47ce61b1ce0ad32d873ee2ec6ee9b5bfcfd0cf763749f0b191db055195bca1c8",
+      "mtime_local": "2025-07-31T17:39:24-07:00"
+    },
+    "qcbm_summary_hellinger.csv": {
+      "sha256": "271a7c4810ced7f5ce8bea1eb611c4962c8ca285a7fa7585ee67c5672cd02f17",
+      "mtime_local": "2025-07-31T17:42:44-07:00"
+    },
+    "qcbm_summary_tvd.csv": {
+      "sha256": "820ae839cd9c99d884d4cb0241d545f997be53b82f06069e1dd54945a7a52e91",
+      "mtime_local": "2025-07-31T17:46:12-07:00"
+    },
+    "qcbm_summary_mmd.csv": {
+      "sha256": "9475025fd2fb1fbe8bced8aae58640160ffa1ffab081b93ee6d16b2b2b68048e",
+      "mtime_local": "2025-07-31T17:32:56-07:00"
+    }
+  },
+  "notes": "Exactly 5 20-row historical archive CSVs, public NOAA hail empirical modeling only, no generic qcbm_summary.csv. Historical revision not authenticated. dda60c87074d9f90b788b8b7a243dd639ebbeb50 ring addition commit dated 2025-07-31 17:22:51 UTC-07; timestamps consistent with post-ring campaign, not proof. Original SVG stays local."
+}

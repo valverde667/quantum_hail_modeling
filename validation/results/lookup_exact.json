@@ -1,0 +1,12 @@
+{
+  "mean": 0.6200000000000032,
+  "sd": 0.6647483189408604,
+  "var95": 1.9,
+  "es95": 2.5577812405139864,
+  "strict_tvar95": 2.5658567642931627,
+  "zero_probability": 0.1679055599467585,
+  "at_var_probability": 0.008593493966953096,
+  "tail_probability": 0.04939359902818227,
+  "omitted_mass_numeric": 0.0,
+  "omitted_mass_chernoff": 2.680560157327313e-22
+}

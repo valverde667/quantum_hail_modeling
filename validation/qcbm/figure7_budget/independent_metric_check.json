@@ -1,0 +1,7 @@
+{
+  "pipelines": 8,
+  "calls": 5405,
+  "actual_shots": 11069440,
+  "metric_and_training_checks": 5597,
+  "max_abs_metric_discrepancy": 1.6514567491299204e-15
+}
