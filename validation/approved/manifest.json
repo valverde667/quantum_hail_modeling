@@ -1,0 +1,110 @@
+{
+  "source_base_commit": "aa709c419cfa8274a701471ff35c9d5918f7ea76",
+  "classical_validation_commit": "41a1e3701c0b5be483e19f144d0b35acbfb85518",
+  "approved_on": "2026-12-25",
+  "county": "Tarrant County, TX (state TX, CZ_TYPE C, CZ_FIPS 439)",
+  "n_valid": 1246,
+  "year_span": [
+    1980,
+    2024
+  ],
+  "years": 45,
+  "simulation_years": 1000000,
+  "seed": 42,
+  "nb_r": 1.4745460275522055,
+  "nb_p": 0.05056146615709248,
+  "mean_count": 27.68888888888889,
+  "variance_count": 547.6282828282827,
+  "scaled_gamma_shape": 0.0691,
+  "scaled_gamma_conditional_mean": "lookup D(s)",
+  "canonical_risk": "inverse-ECDF VaR and integrated-quantile expected shortfall",
+  "raw_array_hashes_verified": true,
+  "analytic": {
+    "lookup": {
+      "event_mean": 0.02199036918138042,
+      "event_variance": 0.00595302077402101,
+      "event_sd": 0.07715582138776704,
+      "annual_mean": 0.608888888888889,
+      "annual_variance": 0.4296526096668216,
+      "annual_sd": 0.6554789162641478,
+      "annual_zero": 0.17267519715937266
+    },
+    "unscaled": {
+      "event_mean": 893.4395052269667,
+      "event_variance": 2419818.8056603377,
+      "event_sd": 1555.5766794537444,
+      "annual_mean": 24738.347189173346,
+      "annual_variance": 504137690.6268662,
+      "annual_sd": 22453.010725220487,
+      "annual_zero": 0.012266549820717095
+    },
+    "scaled_shape": {
+      "event_mean": 0.02199036918138042,
+      "event_variance": 0.0991020382957926,
+      "event_sd": 0.31480476218728426,
+      "annual_mean": 0.608888888888889,
+      "annual_variance": 3.008845405936319,
+      "annual_sd": 1.734602376896884,
+      "annual_zero": 0.17267519715937266
+    }
+  },
+  "empirical": [
+    {
+      "name": "lookup",
+      "k": null,
+      "n": 1000000,
+      "mean": 0.6076446999999999,
+      "sd": 0.6548151865693939,
+      "var95": 1.9,
+      "es95": 2.51483,
+      "legacy_var95": 1.9,
+      "legacy_strict_tvar95": 2.5546594829422036,
+      "max": 8.0,
+      "zero_count": 172717,
+      "at_var": 8366,
+      "above_var": 46958,
+      "mean_mcse": 0.0006548151865693938,
+      "array_sha256": "7208ff8369b51b6f17b2fee390583cb32f48b9efee37a21fef8627435511ac01",
+      "seed": 42,
+      "county_only": true
+    },
+    {
+      "name": "unscaled",
+      "k": null,
+      "n": 1000000,
+      "mean": 24693.66671546,
+      "sd": 22447.261798044066,
+      "var95": 69188.26,
+      "es95": 89864.72143579999,
+      "legacy_var95": 69188.26899999999,
+      "legacy_strict_tvar95": 89864.72143580002,
+      "max": 310664.5800000001,
+      "zero_count": 12151,
+      "at_var": 1,
+      "above_var": 50000,
+      "mean_mcse": 22.447261798044067,
+      "array_sha256": "eecc075553024aeeac49c6c52347afcba91485a3743e380c2a4a5044ded0b743",
+      "seed": 42,
+      "county_only": true
+    },
+    {
+      "name": "scaled_shape",
+      "k": 0.0691,
+      "n": 1000000,
+      "mean": 0.6067876949689163,
+      "sd": 1.735253864854894,
+      "var95": 3.103948255655273,
+      "es95": 6.445947237813286,
+      "legacy_var95": 3.103949072531925,
+      "legacy_strict_tvar95": 6.445947237813287,
+      "max": 76.76716821521845,
+      "zero_count": 172717,
+      "at_var": 1,
+      "above_var": 50000,
+      "mean_mcse": 0.001735253864854894,
+      "array_sha256": "b51c5e7a41b2d8a22397c405544f30e93ff4f5e28a1bc3cf8723328233494b98",
+      "seed": 42,
+      "county_only": true
+    }
+  ]
+}

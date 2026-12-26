@@ -1,0 +1,16 @@
+test_analytic (test_reproduce.TestClassicalValidation.test_analytic) ... ok
+test_atoms_fractional_and_strict (test_reproduce.TestClassicalValidation.test_atoms_fractional_and_strict) ... ok
+test_calibration_and_feasibility (test_reproduce.TestClassicalValidation.test_calibration_and_feasibility) ... ok
+test_count (test_reproduce.TestClassicalValidation.test_count) ... ok
+test_data_exact (test_reproduce.TestClassicalValidation.test_data_exact) ... ok
+test_exact_compound_lookup (test_reproduce.TestClassicalValidation.test_exact_compound_lookup) ... ok
+test_historical_pmf_mismatch (test_reproduce.TestClassicalValidation.test_historical_pmf_mismatch) ... ok
+test_lookup_order_independent (test_reproduce.TestClassicalValidation.test_lookup_order_independent) ... ok
+test_rng_and_theory (test_reproduce.TestClassicalValidation.test_rng_and_theory) ... ok
+test_stale_gamma_scale (test_reproduce.TestClassicalValidation.test_stale_gamma_scale) ... ok
+test_zero_severity (test_reproduce.TestClassicalValidation.test_zero_severity) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.932s
+
+OK

@@ -1,0 +1,55 @@
+{
+  "source_revision": "aa709c419cfa8274a701471ff35c9d5918f7ea76",
+  "historical_source_sha256": "503284ded721b6ad8ef6dcdfc837ccfa95d512aeb7a7cb14fc36c7ac62b3c147",
+  "python": "3.12.16",
+  "numpy": "2.3.0",
+  "scipy": "1.15.3",
+  "pandas": "2.3.0",
+  "qiskit": "2.1.0",
+  "qiskit_aer": "0.17.1",
+  "seeds": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "shots_per_call": 2048,
+  "optimizer": "COBYLA",
+  "function_evaluation_budget": 1000,
+  "tol": 1e-10,
+  "transpile_seed": 20261225,
+  "circuit_ops": {
+    "rz": 20,
+    "rx": 15,
+    "cx": 10,
+    "measure": 5,
+    "barrier": 1
+  },
+  "transpiled_ops": {
+    "rz": 20,
+    "rx": 15,
+    "cx": 10,
+    "measure": 5,
+    "barrier": 1
+  },
+  "circuit_depth": 18,
+  "transpiled_depth": 18,
+  "backend": "AerSimulator(method=statevector,max_parallel_threads=1)",
+  "parameter_rng": "legacy RandomState(seed), second 35 uniforms after diagnostic draw",
+  "shot_seed_rng": "default_rng(SeedSequence([seed,20261225])); paired common per-call seeds across conditions, independent across seed blocks; holdout separate last draw",
+  "diagnostic_shots": "omitted unused historical diagnostic circuit; initial parameters generated to preserve second stream",
+  "raw_data_hashes": {
+    "hail_data_1980to2000.csv": "6975097edc6decbfe1cb9fcfc14a8efa982f464dedb95b2f2f8656f965267ed1",
+    "hail_data_2001to2017.csv": "aca9d0931d206a60b257bde4bb87beb6f247efccb3492fca2248d54de057ed5f",
+    "hail_data_2018to2024.csv": "f542d3151c1852b3c7c26ae84808ba859a0132b5a61e1c1013435d7285bd464f"
+  },
+  "scenario_definitions": {
+    "county_postselected": "approved PMF, conditioned on valid indices",
+    "county_full": "approved PMF padded with 14 zeros, all measured states retained"
+  },
+  "data_pmf_TV": 0.004891630872423067,
+  "objectives": [
+    "js_divergence"
+  ],
+  "scope": "Manuscript Fig7 budget, 2 scenarios x 4 original figure seeds, separately capped at 285 wall-clock seconds."
+}

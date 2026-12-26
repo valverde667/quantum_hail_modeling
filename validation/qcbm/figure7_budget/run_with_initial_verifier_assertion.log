@@ -1,0 +1,20 @@
+All 11 deterministic groups passed (circuit, labels, metrics, leakage counterexample, transpose, seed replay).
+county_postselected js_divergence 20 nfev 625 sec 6.74 leak 0.446 fullTV 0.485
+county_postselected js_divergence 21 nfev 681 sec 8.29 leak 0.477 fullTV 0.502
+county_postselected js_divergence 22 nfev 694 sec 9.86 leak 0.471 fullTV 0.514
+county_postselected js_divergence 23 nfev 627 sec 5.95 leak 0.497 fullTV 0.56
+county_full js_divergence 20 nfev 708 sec 5.74 leak 0.069 fullTV 0.148
+county_full js_divergence 21 nfev 725 sec 6.12 leak 0.101 fullTV 0.305
+county_full js_divergence 22 nfev 709 sec 7.32 leak 0.015 fullTV 0.211
+county_full js_divergence 23 nfev 628 sec 7.52 leak 0.326 fullTV 0.519
+Traceback (most recent call last):
+  File "/workspace/scratch/4aeb9b32799e/qcbm_phase2/artifacts/qcbm_figure7.py", line 50, in <module>
+    a=argparse.ArgumentParser();a.add_argument('--repo',type=Path,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--primary',type=Path,required=True);ns=a.parse_args();run(ns.repo,ns.out,ns.primary)
+                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4aeb9b32799e/qcbm_phase2/artifacts/qcbm_figure7.py", line 29, in run
+    d,sumry=audit.check(out,repo)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4aeb9b32799e/qcbm_phase2/artifacts/qcbm_analysis.py", line 50, in check
+    assert np.isclose(r['training_objective'],min(v[0] for v in trace),atol=1e-12)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

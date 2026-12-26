@@ -1,0 +1,19 @@
+{
+  "completed_pipelines": 75,
+  "failed_pipelines": 0,
+  "total_actual_measurement_shots": 15513600,
+  "training_shots": 15360000,
+  "holdout_shots": 153600,
+  "total_calls": 7575,
+  "train_calls": 7500,
+  "holdout_calls": 75,
+  "returned_valid_holdout_shots": 98116,
+  "returned_unused_holdout_shots": 55484,
+  "train_seconds": 124.25515203099985,
+  "holdout_and_exact_seconds": 1.8720995569995011,
+  "ledger_simulator_seconds": 63.071142939998936,
+  "success_optimizer_count": 0,
+  "stopped_at_budget_count": 75,
+  "zero_valid_training_evaluations": 0,
+  "deterministic_seed_replay_test_shots": 4096
+}

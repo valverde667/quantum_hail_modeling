@@ -1,0 +1,19 @@
+{
+  "pipelines": [
+    {
+      "pipeline": "mixed_postselected_kl_divergence_0",
+      "exact_replay": true,
+      "actual_shots": 206848,
+      "calls": 101
+    },
+    {
+      "pipeline": "county_full_js_divergence_0",
+      "exact_replay": true,
+      "actual_shots": 206848,
+      "calls": 101
+    }
+  ],
+  "actual_pipeline_shots": 413696,
+  "actual_calls": 202,
+  "preflight_test_shots": 4096
+}
