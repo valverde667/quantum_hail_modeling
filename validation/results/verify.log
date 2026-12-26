@@ -1,0 +1,5 @@
+20 arrays verified independently (hash, moments, VaR, top-5% ES, maximum, zeros)
+lookup_correct complete 1m exact replay and 100k prefix verified
+unscaled_correct complete 1m exact replay and 100k prefix verified
+scaled_explicit_shape complete 1m exact replay and 100k prefix verified
+scaled_fixed_annual_variance complete 1m exact replay and 100k prefix verified
